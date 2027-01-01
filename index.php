@@ -354,6 +354,17 @@ $email_display = '<a href="mailto:' . $email . '">' . $email . '</a>';
       </div>
     </div>
 
+    <div class="project-card reveal" style="transition-delay: 0.4s">
+      <div class="project-num">005</div>
+      <div class="project-title">Mastellino, l'app per la raccolta differenziata</div>
+      <div class="project-desc">Ti dice cosa mettere fuori domani e ti manda un promemoria. L'ho progettata e realizzata per Vittoria: sito, app per telefono e pannello per aggiornare calendari e avvisi. È un servizio indipendente, non ufficiale. <a href="https://mastellino.it" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">Provala su mastellino.it</a>, <a href="https://apps.apple.com/it/app/mastellino/id6843449088" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">scaricala dall'App Store</a> o <a href="https://play.google.com/store/apps/details?id=it.mastellino.app" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">da Google Play</a>.</div>
+      <div class="project-tech">
+        <span class="tag">App per iPhone, iPad e Android</span>
+        <span class="tag">Sito web</span>
+        <span class="tag">Notifiche</span>
+      </div>
+    </div>
+
   </div>
 </section>
 
